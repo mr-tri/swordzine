@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swordzine – Your Local Riff Gazette</title>
+  <meta name="description" content="Swordzine: kostenloses, unabhängiges Fanzine für Rock, Metal und Stoner aus Köln. Ausgaben, Gig-Kalender für Köln & NRW und die Pinnwand.">
+  <meta property="og:title" content="Swordzine – Your Local Riff Gazette">
+  <meta property="og:description" content="Fanzine für Rock, Metal und Stoner aus Köln. Kostenlos, unabhängig, fanmade.">
+  <meta property="og:image" content="img/social.png">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <h1><img src="img/wordmark.png" alt="Swordzine" width="1140" height="430"></h1>
+    <p class="motto">Your Local Riff Gazette</p>
+    <nav class="tabs" aria-label="Bereiche">
+      <a href="#ausgaben" data-tab="ausgaben">Ausgaben</a>
+      <a href="#kalender" data-tab="kalender">Kalender</a>
+      <a href="#pinnwand" data-tab="pinnwand">Pinnwand</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-ausgaben" class="panel">
+      <h2>Ausgaben</h2>
+      <p class="deck">Kostenlos, unabhängig, fanmade. Zum Online-Lesen oder als PDF zum Selberdrucken und Falten.</p>
+      <div id="ausgaben-liste"></div>
+    </section>
+
+    <section id="tab-kalender" class="panel">
+      <h2>Gigs of the Realm</h2>
+      <p class="deck">Konzerte in Köln &amp; NRW. Alle Angaben ohne Gewähr, vorher beim Laden checken.
+        Gig vergessen? <a href="mailto:swordzine666@gmail.com">swordzine666@gmail.com</a></p>
+      <div id="kalender-liste"></div>
+    </section>
+
+    <section id="tab-pinnwand" class="panel">
+      <h2>Pinnwand</h2>
+      <p class="deck">Was ihr mir schickt und was es nicht ins Heft geschafft hat.
+        Selber was anpinnen? <a href="mailto:swordzine666@gmail.com">swordzine666@gmail.com</a></p>
+      <div id="pinnwand-liste" class="board"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="bar">Kostenlos &nbsp;◆&nbsp; Unabhängig &nbsp;◆&nbsp; Fanmade</p>
+    <p>
+      <a href="mailto:swordzine666@gmail.com">swordzine666@gmail.com</a> &nbsp;◆&nbsp;
+      <a href="https://www.instagram.com/sword.zine/">@sword.zine</a> &nbsp;◆&nbsp;
+      <a href="impressum.html">Impressum &amp; Datenschutz</a>
+    </p>
+    <p class="small">Kein Platz für Faschos, rassistisches oder misogynes Gedankengut oder andere unsympathische -ismen.</p>
+  </footer>
+
+  <dialog id="leser" aria-label="Ausgabe lesen">
+    <div class="leser-kopf">
+      <span id="leser-seite"></span>
+      <button type="button" id="leser-zu" aria-label="Schließen">✕</button>
+    </div>
+    <img id="leser-bild" alt="">
+    <div class="leser-fuss">
+      <button type="button" id="leser-zurueck" aria-label="Vorherige Seite">◀</button>
+      <button type="button" id="leser-weiter" aria-label="Nächste Seite">▶</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

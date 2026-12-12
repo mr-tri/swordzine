@@ -1,0 +1,20 @@
+[
+  {
+    "nummer": 1,
+    "titel": "(Grim and Frostbitten) Winter",
+    "erschienen": "Dezember 2026",
+    "beschreibung": "Die allererste Ausgabe: Lokale Releases aus Köln & NRW, vergessene Perlen aus den Siebzigern, das Meme der Ausgabe und als Poster auf der Rückseite der Gig-Kalender für Januar bis April 2027.",
+    "inhalt": [
+      "Meme von @obermaus4tausend",
+      "New Local Releases: Aeon Temple, Bloodflowers, Kettenstrafe, NIGH",
+      "Gems from the Past: NEU!, Night Sun, The Funkees, Exuma",
+      "Last Swords & Kontakt",
+      "Poster: Gigs of the Realm"
+    ],
+    "pdf": "ausgaben/swordzine-01.pdf",
+    "seiten": [
+      "img/nr01/s1.jpg", "img/nr01/s2.jpg", "img/nr01/s3.jpg", "img/nr01/s4.jpg",
+      "img/nr01/s5.jpg", "img/nr01/s6.jpg", "img/nr01/s7.jpg", "img/nr01/s8.jpg"
+    ]
+  }
+]
