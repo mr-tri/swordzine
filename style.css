@@ -82,21 +82,28 @@ h2 { font: 400 52px/1 var(--head); margin: 0 0 6px; }
 .gig .info { font: 15px/1.35 var(--type); margin: 0; }
 .past-note { font-family: var(--type); font-size: 14px; color: var(--grey); margin-top: 20px; }
 
-/* ---------- Pinnwand ---------- */
-.board { columns: 2 300px; column-gap: 26px; }
-.pin {
-  break-inside: avoid; position: relative; background: #fbfaf6; border: 1px solid var(--ink);
-  box-shadow: 4px 4px 0 var(--ink); padding: 22px 20px 16px; margin: 6px 0 28px;
-  transform: rotate(var(--tilt, 0deg));
+/* ---------- Artefakte ---------- */
+.vault { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 40px 30px; padding-top: 14px; }
+.relic {
+  position: relative; background: #f7f2e4; border: 4px double var(--ink);
+  outline: 1px solid var(--ink); outline-offset: 5px; margin: 0 6px; display: flex; flex-direction: column;
+  padding: 18px 20px 14px; text-align: center;
 }
-.pin::before { /* Reißzwecke */
-  content: ""; position: absolute; top: -8px; left: 50%; width: 16px; height: 16px; margin-left: -8px;
-  border-radius: 50%; background: var(--ink); box-shadow: inset -3px -3px 0 #4a4945;
+.relic::before, .relic::after { /* Ornament-Ecken */
+  content: "◆"; position: absolute; font-size: 14px; line-height: 1; background: var(--paper); padding: 0 4px;
 }
-.pin h3 { font: 400 26px/1.1 var(--head); margin: 0 0 8px; }
-.pin p { margin: 0 0 10px; white-space: pre-line; }
-.pin img { border: 1px solid var(--ink); margin: 4px 0 12px; filter: grayscale(1) contrast(1.1); }
-.pin .von { font: 14px/1.3 var(--type); color: var(--grey); margin: 0; }
+.relic::before { top: -14px; left: 50%; transform: translateX(-50%); }
+.relic::after { bottom: -14px; left: 50%; transform: translateX(-50%); }
+.relic-kopf {
+  display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 0 0 10px;
+  font: 700 11px/1.3 var(--caps); letter-spacing: .2em; text-transform: uppercase;
+}
+.relic-kopf span + span::before { content: "✠"; margin-right: 10px; }
+.relic h3 { font: 400 28px/1.1 var(--head); margin: 0 0 10px; }
+.relic h3::after { content: "— ◆ —"; display: block; font: 12px/1 var(--body); color: var(--grey); margin-top: 8px; }
+.relic p { margin: 0 0 10px; white-space: pre-line; text-align: left; }
+.relic img { border: 1px solid var(--ink); margin: 4px auto 12px; }
+.relic .von { font: italic 15px/1.3 var(--body); color: var(--grey); margin: auto 0 0; padding-top: 6px; text-align: center; }
 
 /* ---------- Fuß ---------- */
 footer { text-align: center; border-top: 2px solid var(--line); padding: 0 0 40px; font-size: 16px; }

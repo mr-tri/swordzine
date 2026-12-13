@@ -1,6 +1,6 @@
-// Swordzine: Tabs, Ausgaben, Kalender, Pinnwand. Inhalte kommen aus data/*.json.
+// Swordzine: Tabs, Ausgaben, Kalender, Artefakte. Inhalte kommen aus data/*.json.
 
-const TABS = ["ausgaben", "kalender", "pinnwand"];
+const TABS = ["ausgaben", "kalender", "artefakte"];
 const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
 const MON_KURZ = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
 const TAGE = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
@@ -17,6 +17,7 @@ async function load(name) {
 
 // ---------- Tabs ----------
 function showTab() {
+  if (location.hash === "#pinnwand") history.replaceState(null, "", "#artefakte"); // alter Link
   const id = TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : TABS[0];
   for (const t of TABS) document.getElementById(`tab-${t}`).classList.toggle("active", t === id);
   for (const a of document.querySelectorAll(".tabs a")) {
@@ -103,29 +104,33 @@ async function renderKalender() {
   }
 }
 
-// ---------- Pinnwand ----------
-async function renderPinnwand() {
-  const el = document.getElementById("pinnwand-liste");
+// ---------- Artefakte ----------
+async function renderArtefakte() {
+  const el = document.getElementById("artefakte-liste");
   try {
-    const list = (await load("pinnwand")).sort((a, b) => b.datum.localeCompare(a.datum));
-    el.innerHTML = list.map((p, i) => {
+    // Älteste zuerst nummerieren (Nº 001 = erstes Artefakt), dann neueste oben anzeigen.
+    const list = (await load("artefakte"))
+      .sort((a, b) => a.datum.localeCompare(b.datum))
+      .map((p, i) => ({ ...p, nr: String(i + 1).padStart(3, "0") }))
+      .reverse();
+    el.innerHTML = list.map((p) => {
       const d = parseDate(p.datum);
-      const tilt = [-1.2, 0.8, -0.5, 1.1, 0.3, -0.9][i % 6];
       return `
-        <article class="pin" style="--tilt:${tilt}deg">
+        <article class="relic">
+          <p class="relic-kopf"><span>Artefakt Nº ${p.nr}</span>${p.art ? `<span>${esc(p.art)}</span>` : ""}</p>
           ${p.titel ? `<h3>${esc(p.titel)}</h3>` : ""}
           ${p.bild ? `<img src="${esc(p.bild)}" alt="${esc(p.bildtext || p.titel || "")}" loading="lazy">` : ""}
           ${p.text ? `<p>${esc(p.text)}</p>` : ""}
           ${p.link ? `<p><a href="${esc(p.link)}">${esc(p.linktext || p.link)}</a></p>` : ""}
-          <p class="von">${p.von ? `von ${esc(p.von)} · ` : ""}${d.getDate()}. ${MONATE[d.getMonth()]} ${d.getFullYear()}</p>
+          <p class="von">${p.von ? `Dargebracht von ${esc(p.von)} · ` : ""}${d.getDate()}. ${MONATE[d.getMonth()]} ${d.getFullYear()}</p>
         </article>`;
-    }).join("") || `<p class="empty">Noch nichts angepinnt.</p>`;
+    }).join("") || `<p class="empty">Die Schatzkammer ist noch leer.</p>`;
   } catch (e) {
-    el.innerHTML = `<p class="empty">Pinnwand konnte nicht geladen werden.</p>`;
+    el.innerHTML = `<p class="empty">Artefakte konnten nicht geladen werden.</p>`;
     console.error(e);
   }
 }
 
 renderAusgaben();
 renderKalender();
-renderPinnwand();
+renderArtefakte();

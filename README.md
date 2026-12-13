@@ -1,6 +1,6 @@
 # swordzine.de
 
-Statische Seite für GitHub Pages, ohne Build-Schritt. Drei Tabs: Ausgaben, Kalender, Pinnwand.
+Statische Seite für GitHub Pages, ohne Build-Schritt. Drei Tabs: Ausgaben, Kalender, Artefakte.
 
 ## Inhalte pflegen
 
@@ -14,16 +14,18 @@ rechnet die Seite selbst aus. Vergangene Gigs werden automatisch ausgeblendet.
 ```
 `link` ist optional (z. B. Tickets oder Facebook-Event).
 
-**Was anpinnen:** `data/pinnwand.json`. Neueste Einträge kommen automatisch nach oben.
-Alles außer `datum` ist optional. Bilder in `img/pinnwand/` ablegen.
+**Artefakt hinzufügen:** `data/artefakte.json`. Neueste Einträge kommen automatisch nach oben,
+die Nummer („Artefakt Nº 007“) vergibt die Seite selbst nach Datum (ältestes = Nº 001).
+Alles außer `datum` ist optional. Bilder in `img/artefakte/` ablegen.
 
 ```json
 {
   "datum": "2027-01-05",
+  "art": "Einsendung, Fundstück, Flyer, Demo …",
   "von": "Name oder @handle",
   "titel": "Überschrift",
   "text": "Text. Leerzeilen mit \n\n",
-  "bild": "img/pinnwand/datei.jpg",
+  "bild": "img/artefakte/datei.jpg",
   "bildtext": "Beschreibung fürs Bild (Barrierefreiheit)",
   "link": "https://band.bandcamp.com",
   "linktext": "Auf Bandcamp anhören"
@@ -64,7 +66,3 @@ lädt die JSON-Dateien dann nicht.)
 
 Später reicht nach jeder Änderung: `git add . && git commit -m "Gigs aktualisiert" && git push`.
 Oder direkt auf github.com die Datei öffnen, auf den Stift klicken, ändern, speichern.
-
-## Vor dem Veröffentlichen
-
-`impressum.html`: Name und Anschrift eintragen (Platzhalter in eckigen Klammern).
