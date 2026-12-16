@@ -24,6 +24,16 @@
   { "datum": "2027-03-23", "bands": "Saxon", "ort": "E-Werk, Köln", "genre": "Heavy Metal" },
   { "datum": "2027-03-23", "bands": "Takeshi’s Cashew", "ort": "Bumann & Sohn, Köln", "genre": "Cosmo-Funk / Kraut" },
   { "datum": "2027-03-27", "bands": "Mastodon + Monolord", "ort": "Carlswerk Victoria, Köln", "genre": "Prog / Sludge Metal" },
-  { "datum": "2027-04-03", "bands": "Tapedeck Music Fest: Alcest + Gaerea + Agriculture + Daevar u. a.", "ort": "Live Music Hall / Helios 37 / Garagen, Köln", "genre": "Black Metal / Doom" },
-  { "datum": "2027-04-11", "bands": "Zeke", "ort": "Sonic Ballroom, Köln", "genre": "Punk Rock" }
+  { "datum": "2027-04-02", "bands": "Antichrist Siegemachine", "ort": "Bochum", "genre": "Black / Death Metal" },
+  { "datum": "2027-04-03", "bands": "Tapedeck Music Fest: Alcest + Agriculture + Daevar + Coltaine + Gaerea + Grin + Lurch + The Hebridean Sheep + Zerre", "ort": "Live Music Hall / Helios 37 / Garagen, Köln", "genre": "Black Metal / Doom" },
+  { "datum": "2027-04-07", "bands": "Konvent", "ort": "Düsseldorf", "genre": "Death / Doom" },
+  { "datum": "2027-04-11", "bands": "Zeke", "ort": "Sonic Ballroom, Köln", "genre": "Punk Rock" },
+  { "datum": "2027-04-17", "bands": "Moonspell", "ort": "Köln", "genre": "Gothic Metal" },
+  { "datum": "2027-04-25", "bands": "Ultha", "ort": "Christuskirche", "genre": "Black Metal" },
+  { "datum": "2027-05-08", "bands": "Nevermore", "ort": "Köln", "genre": "Prog / Thrash Metal" },
+  { "datum": "2027-05-17", "bands": "Dragged into Sunlight", "ort": "Köln", "genre": "Black / Sludge Metal" },
+  { "datum": "2027-05-18", "bands": "Windhand", "ort": "Köln", "genre": "Doom" },
+  { "datum": "2027-05-22", "bands": "Charity Unleashed", "ort": "Oberhausen" },
+  { "datum": "2027-08-23", "bands": "Neurosis", "ort": "Nijmegen (NL)", "genre": "Post-Metal" },
+  { "datum": "2027-12-14", "bands": "Heilung", "ort": "Düsseldorf", "genre": "Ritual Folk" }
 ]

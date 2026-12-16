@@ -103,6 +103,12 @@ h2 { font: 400 52px/1 var(--head); margin: 0 0 6px; }
 .relic h3::after { content: "— ◆ —"; display: block; font: 12px/1 var(--body); color: var(--grey); margin-top: 8px; }
 .relic p { margin: 0 0 10px; white-space: pre-line; text-align: left; }
 .relic img { border: 1px solid var(--ink); margin: 4px auto 12px; }
+.yt { border: 1px solid var(--ink); aspect-ratio: 16 / 9; margin: 4px 0 12px; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; font-size: 15px; }
+.yt p { text-align: center; margin: 0; }
+.yt .btn { margin: 6px 0; }
+.yt .yt-direkt { font-size: 13px; color: var(--grey); }
+.yt.geladen { padding: 0; }
+.yt iframe { width: 100%; height: 100%; border: 0; display: block; }
 .relic .von { font: italic 15px/1.3 var(--body); color: var(--grey); margin: auto 0 0; padding-top: 6px; text-align: center; }
 
 /* ---------- Fuß ---------- */

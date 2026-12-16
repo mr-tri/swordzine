@@ -122,9 +122,21 @@ async function renderArtefakte() {
           ${p.bild ? `<img src="${esc(p.bild)}" alt="${esc(p.bildtext || p.titel || "")}" loading="lazy">` : ""}
           ${p.text ? `<p>${esc(p.text)}</p>` : ""}
           ${p.link ? `<p><a href="${esc(p.link)}">${esc(p.linktext || p.link)}</a></p>` : ""}
+          ${p.youtube ? `<div class="yt" data-id="${esc(p.youtube)}">
+            <p>Video von YouTube. Beim Abspielen werden Daten (u. a. deine IP-Adresse) an Google/YouTube übertragen. <a href="impressum.html">Datenschutz</a></p>
+            <button type="button" class="btn">▶ Video laden</button>
+            <p class="yt-direkt"><a href="https://www.youtube.com/watch?v=${esc(p.youtube)}" rel="noopener">oder direkt auf YouTube ansehen</a></p>
+          </div>` : ""}
           <p class="von">${p.von ? `Dargebracht von ${esc(p.von)} · ` : ""}${d.getDate()}. ${MONATE[d.getMonth()]} ${d.getFullYear()}</p>
         </article>`;
     }).join("") || `<p class="empty">Die Schatzkammer ist noch leer.</p>`;
+    // YouTube erst nach Klick laden (Zwei-Klick-Lösung, DSGVO)
+    el.querySelectorAll(".yt button").forEach((btn) => btn.addEventListener("click", () => {
+      const box = btn.closest(".yt");
+      const id = encodeURIComponent(box.dataset.id);
+      box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" title="YouTube-Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      box.classList.add("geladen");
+    }));
   } catch (e) {
     el.innerHTML = `<p class="empty">Artefakte konnten nicht geladen werden.</p>`;
     console.error(e);
