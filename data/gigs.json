@@ -34,8 +34,8 @@
   { "datum": "2027-05-17", "bands": "Dragged into Sunlight", "ort": "Köln", "genre": "Black / Sludge Metal" },
   { "datum": "2027-05-18", "bands": "Windhand", "ort": "Köln", "genre": "Doom" },
   { "datum": "2027-05-22", "bands": "Charity Unleashed", "ort": "Oberhausen" },
-  { "datum": "2027-05-27", "bands": "Freak Valley Festival (27.–29.05.): Turbonegro + Brutus + Altin Gün + Castle Rat + Mantar + The Inspector Cluzo + Naxatras + Causa Sui + Lowrider + Nikki Hill + The Schizophonics + Gyasi + Pink Fuzz + Primitive Ring + Doom Gong + Bong Voyage + Maria Iskariot + Cardiel + The Zac Schulze Gang + Vinnum Sabbathi + Mother Engine + Trip + Green Milk From The Planet Orange + The Spooky Eyes + ElliS·D + Rickshaw Billie's Burger Patrol + Terramar + Public House + The Hebridean Sheep", "ort": "Freak Valley, Netphen-Deuz", "genre": "Stoner / Psych / Heavy Rock", "link": "https://freakvalley.de/" },
-  { "datum": "2027-07-10", "bands": "Up in Space – DIY Nonprofit Tagesfestival (Lineup noch nicht angekündigt)", "ort": "Bennohaus, Münster", "genre": "Psychedelic / Stoner / Kraut / Post Rock & Synths", "link": "https://www.upinspace.de" },
+  { "datum": "2027-05-27", "bands": "Freak Valley Festival (27.–29.05.): Turbonegro + Brutus + Altin Gün u. a.", "ort": "Freak Valley, Netphen-Deuz", "genre": "Stoner / Psych / Heavy Rock", "link": "https://freakvalley.de/" },
+  { "datum": "2027-07-10", "bands": "Up in Space: Kuyper + Alber Jupiter + Weltraum + NIGH", "ort": "Bennohaus, Münster", "genre": "Psychedelic / Stoner / Kraut / Post Rock & Synths", "link": "https://www.upinspace.de" },
   { "datum": "2027-08-23", "bands": "Neurosis", "ort": "Nijmegen (NL)", "genre": "Post-Metal" },
   { "datum": "2027-12-14", "bands": "Heilung", "ort": "Düsseldorf", "genre": "Ritual Folk" }
 ]
